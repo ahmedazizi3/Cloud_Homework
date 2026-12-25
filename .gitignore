@@ -1,0 +1,23 @@
+# Environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# Generated test artifacts
+app/industrial_datasheet.pdf
+test_files/
+
+# OS files
+.DS_Store
+Thumbs.db
